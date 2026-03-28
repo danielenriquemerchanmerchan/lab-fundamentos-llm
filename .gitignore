@@ -1,0 +1,66 @@
+# --- Entornos Virtuales (Imprescindible) ---
+venv/
+env/
+.env
+ENV/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# --- Python & Cache ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# --- Bases de Datos (Seguridad de Datos) ---
+*.sqlite3
+*.db
+*.sql
+*.log
+# Excluir dumps de Oracle/PostgreSQL si los haces localmente
+dump.rdb
+
+# --- Variables de Entorno (¡CRÍTICO!) ---
+# Nunca subir credenciales, tokens de bots o llaves API
+.env
+.env.local
+.env.dev
+.env.test
+.env.prod
+.flaskenv
+
+# --- Editores e IDEs ---
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# --- Herramientas de Análisis y Dashboards ---
+# Si usas Power BI local o archivos de logs de Zabbix/Grafana
+*.pbix
+*.pbit
+*.log
+*.bak
+
+# --- Obsidian & Documentación ---
+# Evita subir archivos temporales de Obsidian si documentas ahí
+.obsidian/workspace.json
+.obsidian/appearance.json
